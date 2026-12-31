@@ -136,24 +136,28 @@
   }
 
   async function init() {
-    const [polResp, evalResp] = await Promise.all([
-      fetch("/api/policies"),
-      fetch("/api/evaluation"),
-    ]);
-    allPolicies = await polResp.json();
-    renderPolicies("");
+    try {
+      const [polResp, evalResp] = await Promise.all([
+        fetch("/api/policies"),
+        fetch("/api/evaluation"),
+      ]);
+      allPolicies = await polResp.json();
+      renderPolicies("");
 
-    const evalData = await evalResp.json();
-    if (evalData && evalData.experiments && evalData.experiments.ALL_48 && evalData.experiments.ALL_48.independent_final) {
-      const rows = Object.values(evalData.experiments.ALL_48.independent_final);
-      let html = `<table class="eval-table"><thead><tr><th>System</th><th>Strict Acc</th><th>Decline</th></tr></thead><tbody>`;
-      for (const m of rows) {
-        html += `<tr><td>${m.system_name}</td><td>${m.strict_accuracy_pct}%</td><td>${m.appropriate_decline_rate_pct}%</td></tr>`;
+      const evalData = await evalResp.json();
+      if (evalData && evalData.experiments && evalData.experiments.ALL_48 && evalData.experiments.ALL_48.independent_final) {
+        const rows = Object.values(evalData.experiments.ALL_48.independent_final);
+        let html = `<p class="meta">ALL_48 · independent_final (120 queries)</p><table class="eval-table"><thead><tr><th>System</th><th>Strict Acc</th><th>Citation</th><th>Decline</th></tr></thead><tbody>`;
+        for (const m of rows) {
+          html += `<tr><td>${m.system_name}</td><td>${m.strict_correct}/${m.total_queries} (${m.strict_accuracy_pct}%)</td><td>${m.citation_validity_pct}%</td><td>${m.appropriate_decline_rate_pct}%</td></tr>`;
+        }
+        html += `</tbody></table>`;
+        evalSummary.innerHTML = html;
+      } else {
+        evalSummary.textContent = "Evaluation results not generated yet. Run: python -m evaluation.run_strict_eval";
       }
-      html += `</tbody></table>`;
-      evalSummary.innerHTML = html;
-    } else {
-      evalSummary.textContent = "Run evaluation/run_strict_eval.py to populate results.";
+    } catch (err) {
+      evalSummary.textContent = "Unable to load local evaluation results.";
     }
   }
 
