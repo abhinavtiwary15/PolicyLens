@@ -47,11 +47,45 @@ def _fmt(d: Decimal) -> str:
 
 
 def _infer_operator(text: str, start: int) -> str | None:
-    prefix = text[max(0, start - 35):start].lower()
-    if any(w in prefix for w in ("minimum", "at least", "floor", "above", "exceeding", "more than")):
-        return "min"
-    if any(w in prefix for w in ("maximum", "up to", "capped at", "not exceeding", "at most", "below", "less than")):
+    # Restrict prefix to the current clause segment so prior clauses don't leak operators
+    raw_prefix = text[max(0, start - 35):start]
+    for sep in (",", ";", "."):
+        if sep in raw_prefix:
+            raw_prefix = raw_prefix.rsplit(sep, 1)[-1]
+    prefix = raw_prefix.lower()
+    if any(
+        w in prefix
+        for w in (
+            "not exceeding",
+            "no more than",
+            "maximum",
+            "up to",
+            "capped at",
+            "at most",
+            "under",
+            "below",
+            "less than",
+            "<=",
+            "<",
+        )
+    ):
         return "max"
+    if any(
+        w in prefix
+        for w in (
+            "minimum",
+            "at least",
+            "floor",
+            "above",
+            "over",
+            "exceeding",
+            "more than",
+            "greater than",
+            ">=",
+            ">",
+        )
+    ):
+        return "min"
     if "between" in prefix:
         return "range_low"
     if prefix.strip().endswith(("to", "and", "-")):
@@ -253,12 +287,14 @@ def verify_numbers_against_source(
             missing.append(raw_expected)
             continue
 
-        exp_q = exp_quantities[0]
-        matched = any(
-            quantities_match(exp_q, src_q, allow_unitless_match=allow_unitless_match)
-            for src_q in source_quantities
+        all_matched = all(
+            any(
+                quantities_match(exp_q, src_q, allow_unitless_match=allow_unitless_match)
+                for src_q in source_quantities
+            )
+            for exp_q in exp_quantities
         )
-        if not matched:
+        if not all_matched:
             missing.append(raw_expected)
 
     return len(missing) == 0, missing
