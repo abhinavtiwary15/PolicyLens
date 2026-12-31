@@ -187,3 +187,6 @@ mark {
   .layout-grid, .comparison-grid { grid-template-columns: 1fr; }
   .input-row { flex-direction: column; }
 }
+
+.card { min-width: 0; }
+.table-wrap { width: 100%; overflow-x: auto; }

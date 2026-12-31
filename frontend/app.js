@@ -147,11 +147,11 @@
       const evalData = await evalResp.json();
       if (evalData && evalData.experiments && evalData.experiments.ALL_48 && evalData.experiments.ALL_48.independent_final) {
         const rows = Object.values(evalData.experiments.ALL_48.independent_final);
-        let html = `<p class="meta">ALL_48 · independent_final (120 queries)</p><table class="eval-table"><thead><tr><th>System</th><th>Strict Acc</th><th>Citation</th><th>Decline</th></tr></thead><tbody>`;
+        let html = `<p class="meta">ALL_48 · independent_final (120 queries)</p><div class="table-wrap"><table class="eval-table"><thead><tr><th>System</th><th>Strict Acc</th><th>Citation</th><th>Decline</th></tr></thead><tbody>`;
         for (const m of rows) {
-          html += `<tr><td>${m.system_name}</td><td>${m.strict_correct}/${m.total_queries} (${m.strict_accuracy_pct}%)</td><td>${m.citation_validity_pct}%</td><td>${m.appropriate_decline_rate_pct}%</td></tr>`;
+          html += `<tr><td>${m.system_name}</td><td>${m.strict_accuracy_count}/${m.total} (${m.strict_accuracy_pct}%)</td><td>${m.citation_valid_pct}%</td><td>${m.appropriate_decline_rate_pct}%</td></tr>`;
         }
-        html += `</tbody></table>`;
+        html += `</tbody></table></div>`;
         evalSummary.innerHTML = html;
       } else {
         evalSummary.textContent = "Evaluation results not generated yet. Run: python -m evaluation.run_strict_eval";
