@@ -4,108 +4,25 @@ from __future__ import annotations
 
 import csv
 import json
-import math
 import statistics
-import sys
 import time
 from pathlib import Path
 from typing import Any
 
-_V3_ROOT = Path(__file__).resolve().parent.parent
-_PHASE3_ROOT = _V3_ROOT.parent
-_REPO_ROOT = _PHASE3_ROOT.parent
-_PHASE2_V2_ROOT = _REPO_ROOT / "Phase_2" / "03_PolicyLens_V2"
-_V1_ROOT = _REPO_ROOT / "05_Engineering_Demo" / "PolicyLens"
+from backend.citation import CitationVerifier
+from backend.models import CitationInfo, PolicyClause
+from backend.numerical import verify_numbers_against_source
+from backend.retriever import PolicyLensV3Retriever
+from baselines.always_return import AlwaysReturnBaseline
+from baselines.bm25 import ImprovedBm25Baseline
+from baselines.policylens_v1.models import PolicyClause as V1PolicyClause
+from baselines.policylens_v1.policylens import PolicyLensRetriever as V1Retriever
+from baselines.policylens_v2.models import PolicyClause as V2PolicyClause
+from baselines.policylens_v2.retriever import PolicyLensV2Retriever as V2Retriever
+from baselines.threshold import ThresholdBaseline
+from evaluation.metrics import p95, pct, wilson_ci
 
-for p in (str(_V1_ROOT), str(_V3_ROOT)):
-    if p not in sys.path:
-        sys.path.insert(0, p)
-
-from backend.citation import CitationVerifier  # noqa: E402
-from backend.models import CitationInfo, PolicyClause  # noqa: E402
-from backend.numerical import verify_numbers_against_source  # noqa: E402
-from backend.retriever import PolicyLensV3Retriever  # noqa: E402
-from src.baselines import AlwaysReturnBaseline, ThresholdBaseline  # noqa: E402
-from src.models import PolicyClause as V1PolicyClause  # noqa: E402
-from src.policylens import PolicyLensRetriever as V1Retriever  # noqa: E402
-
-# Import V2 retriever by explicit module path to avoid 'backend' package collision
-import importlib.util  # noqa: E402
-
-def _load_v2_classes():
-    models_spec = importlib.util.spec_from_file_location("v2_models", _PHASE2_V2_ROOT / "backend" / "models.py")
-    v2_models = importlib.util.module_from_spec(models_spec)
-    sys.modules["v2_models"] = v2_models
-    models_spec.loader.exec_module(v2_models)
-
-    num_spec = importlib.util.spec_from_file_location("v2_numerical", _PHASE2_V2_ROOT / "backend" / "numerical.py")
-    v2_num = importlib.util.module_from_spec(num_spec)
-    sys.modules["v2_numerical"] = v2_num
-    num_spec.loader.exec_module(v2_num)
-
-    # Patch relative imports for V2 retriever
-    ret_src = (_PHASE2_V2_ROOT / "backend" / "retriever.py").read_text(encoding="utf-8")
-    ret_src = ret_src.replace("from .models import", "from v2_models import").replace("from .numerical import", "from v2_numerical import")
-    ns: dict[str, Any] = {}
-    exec(compile(ret_src, str(_PHASE2_V2_ROOT / "backend" / "retriever.py"), "exec"), ns)
-    return v2_models.PolicyClause, ns["PolicyLensV2Retriever"]
-
-
-V2PolicyClause, V2Retriever = _load_v2_classes()
-
-
-class ImprovedBm25Baseline:
-    name = "Improved_BM25"
-
-    def __init__(self, clauses: list[PolicyClause], threshold: float = 0.23) -> None:
-        self._inner = PolicyLensV3Retriever(clauses, min_calibrated_score=threshold)
-        self.threshold = threshold
-
-    def query(self, question: str, query_id: str = "Q") -> dict[str, Any]:
-        t0 = time.perf_counter()
-        ranked = self._inner._score_candidates(question)
-        ret_ms = (time.perf_counter() - t0) * 1000.0
-        idx, score = ranked[0]
-        c = self._inner.clauses[idx]
-        ans = score >= self.threshold
-        e2e_ms = (time.perf_counter() - t0) * 1000.0
-        return {
-            "answered": ans,
-            "state": "SUPPORTED" if ans else "INSUFFICIENT_EVIDENCE",
-            "clause_id": c.clause_id if ans else None,
-            "answer_text": c.text if ans else "",
-            "citation": CitationInfo(
-                clause_id=c.clause_id,
-                policy_title=c.policy_title,
-                version=c.version,
-                effective_date=c.effective_date,
-                status=c.status,
-                supporting_sentence=c.text,
-            ) if ans else None,
-            "retrieval_ms": ret_ms,
-            "e2e_ms": e2e_ms,
-        }
-
-
-def wilson_ci(successes: int, total: int, z: float = 1.96) -> tuple[float, float]:
-    if total == 0:
-        return (0.0, 0.0)
-    p = successes / total
-    denom = 1.0 + (z * z) / total
-    center = (p + (z * z) / (2.0 * total)) / denom
-    half = (z * math.sqrt((p * (1.0 - p) + (z * z) / (4.0 * total)) / total)) / denom
-    return (round(max(0.0, center - half) * 100.0, 2), round(min(1.0, center + half) * 100.0, 2))
-
-
-def _pct(num: int, den: int) -> float:
-    return round((num / den) * 100.0, 2) if den > 0 else 0.0
-
-
-def _p95(values: list[float]) -> float:
-    if not values:
-        return 0.0
-    s = sorted(values)
-    return round(s[min(len(s) - 1, math.ceil(0.95 * len(s)) - 1)], 4)
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 def _adapt(sys_obj: Any, clause_map: dict[str, PolicyClause], question: str, query_id: str) -> dict[str, Any]:
@@ -170,8 +87,8 @@ def _adapt(sys_obj: Any, clause_map: dict[str, PolicyClause], question: str, que
 
 
 def run_all_experiments() -> None:
-    ds_dir = _PHASE3_ROOT / "03_Datasets"
-    eval_dir = _PHASE3_ROOT / "04_Evaluation"
+    ds_dir = _PROJECT_ROOT / "datasets"
+    eval_dir = _PROJECT_ROOT / "results"
     eval_dir.mkdir(parents=True, exist_ok=True)
 
     all_policies = [
@@ -290,25 +207,25 @@ def run_all_experiments() -> None:
                     "system_name": sys_name,
                     "total": total,
                     "strict_accuracy_count": strict_ok,
-                    "strict_accuracy_pct": _pct(strict_ok, total),
+                    "strict_accuracy_pct": pct(strict_ok, total),
                     "loose_accuracy_count": loose_ok,
-                    "loose_accuracy_pct": _pct(loose_ok, total),
+                    "loose_accuracy_pct": pct(loose_ok, total),
                     "wilson_95_ci_pct": [ci_low, ci_high],
                     "citation_valid_count": cit_ok,
-                    "citation_valid_pct": _pct(cit_ok, sup_total),
+                    "citation_valid_pct": pct(cit_ok, sup_total),
                     "numerical_strict_count": num_ok,
                     "numerical_strict_total": num_total,
-                    "numerical_strict_pct": _pct(num_ok, num_total),
+                    "numerical_strict_pct": pct(num_ok, num_total),
                     "unsupported_answer_count": unsup_ans,
-                    "unsupported_answer_rate_pct": _pct(unsup_ans, unsup_total),
+                    "unsupported_answer_rate_pct": pct(unsup_ans, unsup_total),
                     "appropriate_decline_count": app_dec,
-                    "appropriate_decline_rate_pct": _pct(app_dec, unsup_total),
+                    "appropriate_decline_rate_pct": pct(app_dec, unsup_total),
                     "incorrect_decline_count": inc_dec,
-                    "incorrect_decline_rate_pct": _pct(inc_dec, sup_total),
+                    "incorrect_decline_rate_pct": pct(inc_dec, sup_total),
                     "median_retrieval_ms": round(statistics.median(ret_lats), 4),
-                    "p95_retrieval_ms": _p95(ret_lats),
+                    "p95_retrieval_ms": p95(ret_lats),
                     "median_e2e_ms": round(statistics.median(e2e_lats), 4),
-                    "p95_e2e_ms": _p95(e2e_lats),
+                    "p95_e2e_ms": p95(e2e_lats),
                 }
                 results_payload["experiments"][exp_name][split_name][sys_name] = m
                 comparison_rows.append(
