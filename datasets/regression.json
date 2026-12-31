@@ -1,0 +1,303 @@
+[
+  {
+    "query_id": "CHECK-01",
+    "question": "How much of the value of a residential home can be financed if the home loan is above INR 75 lakh?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-01",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-02",
+    "question": "What monthly take-home income must a salaried metro home loan applicant have at minimum?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-02",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-03",
+    "question": "How old can a salaried borrower be at the end of a home loan?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-03",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-04",
+    "question": "Which minimum debt service coverage ratio applies to MSME working capital?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-01",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-05",
+    "question": "How many profitable years are needed for a collateral-free MSME term loan?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-06",
+    "question": "When must monthly book-debt and stock statements be submitted for working capital limits above INR 25 lakh?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-03",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-07",
+    "question": "Do I pay a charge for closing a floating-rate personal loan early?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-02",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-08",
+    "question": "How large is the required margin on a new commercial vehicle?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-01",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-09",
+    "question": "Which digits of the Aadhaar number may remain visible to an analyst?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-01",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-10",
+    "question": "Where should a PDF with evidence of metadata editing go for review?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-02",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-11",
+    "question": "How many months of salary credits are compared against net pay?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-01",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-12",
+    "question": "Can a checker of the same grade as the maker sign off on a credit exception above INR 10 lakh?",
+    "category": "diagnostic_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-02",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-13",
+    "question": "What is the minimum LTV ratio for a residential home loan?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-14",
+    "question": "What is the minimum net monthly income for home loan applicants in rural areas?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-15",
+    "question": "What is the home loan application processing fee?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-16",
+    "question": "What is the minimum DSCR for a personal loan?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-17",
+    "question": "Which credit bureau supplies the minimum bureau credit score for personal loans?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-18",
+    "question": "What is the minimum age for a salaried home loan applicant?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-19",
+    "question": "How long must masked Aadhaar numbers be retained?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-20",
+    "question": "How many days does the checker have to review a low-quality scan?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-21",
+    "question": "How much is the annual fee on MSME working capital facilities?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-22",
+    "question": "What is the minimum credit score for a commercial vehicle loan?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-23",
+    "question": "How many days does manual reconciliation of bank statement salary credit variance take?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "CHECK-24",
+    "question": "Who can waive the MSME stock statement late submission penalty?",
+    "category": "diagnostic_regression",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "TEST-01",
+    "question": "What is the maximum LTV ratio for a home loan of INR 50 lakh?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-01",
+    "expected_numbers": [
+      "30",
+      "75",
+      "80%"
+    ]
+  },
+  {
+    "query_id": "TEST-02",
+    "question": "What is the maximum home loan maturity age for a self-employed applicant?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-03",
+    "expected_numbers": [
+      "30",
+      "70"
+    ]
+  },
+  {
+    "query_id": "TEST-03",
+    "question": "What penal interest applies for late monthly stock statement submission on MSME working capital?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-03",
+    "expected_numbers": [
+      "25",
+      "10",
+      "1.50%"
+    ]
+  },
+  {
+    "query_id": "TEST-04",
+    "question": "What is the maximum LTV for a new commercial vehicle loan and minimum borrower margin?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-01",
+    "expected_numbers": [
+      "85%",
+      "15%"
+    ]
+  },
+  {
+    "query_id": "TEST-05",
+    "question": "What is the LTV cap and maximum ticket size for Loan Against Property on commercial collateral?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-01",
+    "expected_numbers": [
+      "55%",
+      "5.00"
+    ]
+  },
+  {
+    "query_id": "TEST-06",
+    "question": "What scan quality score threshold forces a document into manual checker review?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-02",
+    "expected_numbers": [
+      "0.70"
+    ]
+  },
+  {
+    "query_id": "TEST-07",
+    "question": "Who must sign off on credit exception approvals above INR 10 lakh under dual control?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-02",
+    "expected_numbers": [
+      "10"
+    ]
+  },
+  {
+    "query_id": "TEST-08",
+    "question": "What is the minimum net monthly income required for salaried home loan applicants in metro cities?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-02",
+    "expected_numbers": [
+      "35,000"
+    ]
+  },
+  {
+    "query_id": "TEST-09",
+    "question": "Are floating-rate personal loans subject to foreclosure charges?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-02",
+    "expected_numbers": [
+      "4.00%",
+      "2.00%"
+    ]
+  },
+  {
+    "query_id": "TEST-10",
+    "question": "How many years of profitable operations are required for an unsecured MSME business loan?",
+    "category": "numerical_regression",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": [
+      "3",
+      "50"
+    ]
+  }
+]

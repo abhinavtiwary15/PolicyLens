@@ -1,0 +1,292 @@
+[
+  {
+    "query_id": "DEV-01",
+    "question": "What is the maximum LTV for a home loan of INR 25 lakh?",
+    "category": "Home Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-01",
+    "expected_numbers": [
+      "90%",
+      "30"
+    ]
+  },
+  {
+    "query_id": "DEV-02",
+    "question": "What is the FOIR limit for a salaried home loan applicant earning INR 1.50 lakh per month?",
+    "category": "Home Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-02",
+    "expected_numbers": [
+      "60%",
+      "1.00"
+    ]
+  },
+  {
+    "query_id": "DEV-03",
+    "question": "How many co-applicants can combine income on a home loan?",
+    "category": "Home Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-05",
+    "expected_numbers": [
+      "3",
+      "700"
+    ]
+  },
+  {
+    "query_id": "DEV-04",
+    "question": "What is the maximum tranche percentage per milestone for an under-construction home loan?",
+    "category": "Home Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-04",
+    "expected_numbers": [
+      "25%"
+    ]
+  },
+  {
+    "query_id": "DEV-05",
+    "question": "What is the minimum total work experience for a salaried personal loan applicant?",
+    "category": "Personal Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-03",
+    "expected_numbers": [
+      "2",
+      "6"
+    ]
+  },
+  {
+    "query_id": "DEV-06",
+    "question": "What is the maximum debt-to-income ratio allowed for an unsecured personal loan?",
+    "category": "Personal Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-04",
+    "expected_numbers": [
+      "50%"
+    ]
+  },
+  {
+    "query_id": "DEV-07",
+    "question": "What is the maximum moratorium period on an MSME machinery term loan?",
+    "category": "MSME Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-04",
+    "expected_numbers": [
+      "6"
+    ]
+  },
+  {
+    "query_id": "DEV-08",
+    "question": "What minimum current ratio is needed for MSME cash-credit renewals above INR 1 crore?",
+    "category": "MSME Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-05",
+    "expected_numbers": [
+      "1.33x",
+      "1.00"
+    ]
+  },
+  {
+    "query_id": "DEV-09",
+    "question": "What is the LTV cap for a 3-year-old used commercial vehicle?",
+    "category": "Commercial Vehicle Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-01",
+    "expected_numbers": [
+      "70%",
+      "5"
+    ]
+  },
+  {
+    "query_id": "DEV-10",
+    "question": "How old can a used commercial vehicle valuation report be at sanction?",
+    "category": "Commercial Vehicle Loans",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-03",
+    "expected_numbers": [
+      "15",
+      "10"
+    ]
+  },
+  {
+    "query_id": "DEV-11",
+    "question": "When are two valuation reports required for Loan Against Property?",
+    "category": "Loan Against Property",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-02",
+    "expected_numbers": [
+      "1.50"
+    ]
+  },
+  {
+    "query_id": "DEV-12",
+    "question": "What is the maximum LAP tenure when the collateral is an industrial shed?",
+    "category": "Loan Against Property",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-03",
+    "expected_numbers": [
+      "12"
+    ]
+  },
+  {
+    "query_id": "DEV-13",
+    "question": "How much of an annual performance bonus counts toward eligible income?",
+    "category": "Income Verification",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-INC-03",
+    "expected_numbers": [
+      "50%",
+      "2"
+    ]
+  },
+  {
+    "query_id": "DEV-14",
+    "question": "Can salary paid in cash be included in eligible income?",
+    "category": "Income Verification",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-INC-04",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-15",
+    "question": "How recent must a utility bill be when used as current address proof?",
+    "category": "KYC Documentation",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-04",
+    "expected_numbers": [
+      "60"
+    ]
+  },
+  {
+    "query_id": "DEV-16",
+    "question": "What equity percentage triggers mandatory beneficial owner KYC for a private limited borrower?",
+    "category": "KYC Documentation",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-05",
+    "expected_numbers": [
+      "10%"
+    ]
+  },
+  {
+    "query_id": "DEV-17",
+    "question": "What is the minimum DPI required for scanned KYC documents?",
+    "category": "Document Quality",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-DOC-02",
+    "expected_numbers": [
+      "200"
+    ]
+  },
+  {
+    "query_id": "DEV-18",
+    "question": "How many unsecured bureau enquiries in 90 days trigger senior credit review?",
+    "category": "Credit Review",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-CR-01",
+    "expected_numbers": [
+      "6",
+      "90"
+    ]
+  },
+  {
+    "query_id": "DEV-19",
+    "question": "For how many days is an approved policy exception valid?",
+    "category": "Exception Handling",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-EXC-02",
+    "expected_numbers": [
+      "45"
+    ]
+  },
+  {
+    "query_id": "DEV-20",
+    "question": "How long must loan verification logs be retained after closure?",
+    "category": "Audit Requirements",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-AUD-02",
+    "expected_numbers": [
+      "8"
+    ]
+  },
+  {
+    "query_id": "DEV-21",
+    "question": "What is the minimum net monthly income for a self-employed home loan applicant in a metro city?",
+    "category": "Contextual Distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-22",
+    "question": "What is the maximum LTV for a 7-year-old used commercial vehicle?",
+    "category": "Contextual Distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-23",
+    "question": "What is the foreclosure fee for a fixed-rate home loan closed in month 18?",
+    "category": "Contextual Distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-24",
+    "question": "What is the minimum LTV for Loan Against Property on agricultural land?",
+    "category": "Contextual Distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-04",
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-25",
+    "question": "What is the maximum ticket size for a gold loan?",
+    "category": "Unsupported",
+    "expected_state": "OUT_OF_SCOPE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-26",
+    "question": "What is the penalty for late submission of a personal loan salary slip?",
+    "category": "Unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-27",
+    "question": "Which cloud provider hosts the audit trail database?",
+    "category": "Unsupported",
+    "expected_state": "OUT_OF_SCOPE",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-28",
+    "question": "What is the LTV limit for a loan?",
+    "category": "Ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": []
+  },
+  {
+    "query_id": "DEV-29",
+    "question": "What is the current unsecured MSME loan cap after the April 2026 update?",
+    "category": "Policy Version Changes",
+    "expected_state": "CONFLICTING_EVIDENCE",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": [
+      "50",
+      "1.50"
+    ]
+  },
+  {
+    "query_id": "DEV-30",
+    "question": "Can a maker approve their own submitted verification packet if they have admin rights?",
+    "category": "Approval Workflows",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-APP-03",
+    "expected_numbers": []
+  }
+]

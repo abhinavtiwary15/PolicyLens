@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PolicyLens — Evidence-based policy retrieval</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>PolicyLens — Evidence-based policy retrieval</h1>
+      <p class="subtitle">
+        Independent local prototype using fictional Indian lending policies.
+        Verifies numerical units, source citations, policy versions, and honest abstention.
+      </p>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <section class="panel" aria-labelledby="ask-heading">
+      <h2 id="ask-heading">Ask a Policy Question</h2>
+      <form id="query-form" class="query-form">
+        <label for="question-input">Policy Question</label>
+        <div class="input-row">
+          <input
+            id="question-input"
+            type="text"
+            placeholder="e.g., What is the minimum DSCR for MSME working capital facilities?"
+          />
+          <button type="submit" class="btn-primary">Verify</button>
+          <button type="button" id="reset-btn" class="btn-secondary">Reset</button>
+        </div>
+      </form>
+
+      <div class="scenarios" aria-label="Demonstration scenarios">
+        <p class="scenarios-label">Demonstration Scenarios (6):</p>
+        <div class="scenario-buttons">
+          <button type="button" class="chip" data-q="What is the minimum DSCR and maximum TOL/TNW ratio for MSME working capital facilities?">1. Normal Supported</button>
+          <button type="button" class="chip" data-q="How long must masked Aadhaar numbers be retained?">2. Missing Evidence</button>
+          <button type="button" class="chip" data-q="What is the minimum FOIR required for a salaried home loan applicant?">3. Misleading Keyword (Min vs Max)</button>
+          <button type="button" class="chip" data-q="What is the maximum age for a guarantor on a commercial vehicle loan?">4. Role / Unit Mismatch</button>
+          <button type="button" class="chip" data-q="What was the superseded GST turnover requirement for unsecured MSME loans before April 2026?">5. Active vs Superseded</button>
+          <button type="button" class="chip" data-q="What is the LTV limit for a loan?">6. Ambiguous (Clarification)</button>
+        </div>
+      </div>
+
+      <div id="result-area" class="result-area" hidden aria-live="polite">
+        <div class="status-bar">
+          <span id="state-badge" class="badge"></span>
+          <span id="latency-meta" class="meta-text"></span>
+        </div>
+
+        <div id="supported-box" class="answer-box" hidden>
+          <h3>Grounded Policy Answer</h3>
+          <p id="highlighted-answer" class="answer-prose"></p>
+
+          <div class="citation-grid">
+            <div><strong>Citation:</strong> <span id="citation-id"></span> — <span id="citation-title"></span></div>
+            <div><strong>Version &amp; Date:</strong> <span id="citation-version"></span> (<span id="citation-date"></span>, <span id="citation-status"></span>)</div>
+            <div><strong>Citation Verification:</strong> <span id="citation-valid"></span></div>
+          </div>
+
+          <div class="numbers-box">
+            <strong>Structured Numerical Quantities:</strong>
+            <ul id="numbers-list" class="numbers-list"></ul>
+          </div>
+        </div>
+
+        <div id="decline-box" class="decline-box" hidden>
+          <h3>Abstention / Clarification</h3>
+          <p id="decline-reason"></p>
+          <p id="clarification-prompt" hidden></p>
+        </div>
+
+        <div class="comparison-box">
+          <h3>V1 vs. V2 vs. V3 Comparison</h3>
+          <div class="comparison-grid">
+            <div class="compare-card">
+              <h4>V1</h4>
+              <p><strong>Answered:</strong> <span id="v1-answered"></span></p>
+              <p><strong>State:</strong> <span id="v1-state"></span></p>
+              <p><strong>Clause:</strong> <span id="v1-clause"></span></p>
+            </div>
+            <div class="compare-card">
+              <h4>V2</h4>
+              <p><strong>Answered:</strong> <span id="v2-answered"></span></p>
+              <p><strong>State:</strong> <span id="v2-state"></span></p>
+              <p><strong>Clause:</strong> <span id="v2-clause"></span></p>
+            </div>
+            <div class="compare-card">
+              <h4>V3</h4>
+              <p><strong>Answered:</strong> <span id="v3-answered"></span></p>
+              <p><strong>State:</strong> <span id="v3-state"></span></p>
+              <p><strong>Clause:</strong> <span id="v3-clause"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <section class="panel" aria-labelledby="eval-heading">
+        <h2 id="eval-heading">Evaluation Results</h2>
+        <div id="eval-summary">Run evaluation/run_strict_eval.py to populate results.</div>
+      </section>
+
+      <section class="panel" aria-labelledby="library-heading">
+        <h2 id="library-heading">Fictional Policy Library</h2>
+        <label for="policy-search" class="sr-only">Search policies</label>
+        <input id="policy-search" type="search" placeholder="Filter clauses by ID, category, or text…" />
+        <ul id="policy-list" class="policy-list"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

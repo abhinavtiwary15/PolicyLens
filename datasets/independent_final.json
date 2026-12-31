@@ -1,0 +1,1260 @@
+[
+  {
+    "query_id": "IND-001",
+    "question": "What LTV ceiling applies to a residential housing loan between INR 30 lakh and INR 75 lakh?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-01",
+    "expected_numbers": [
+      "30",
+      "75",
+      "80%"
+    ],
+    "ground_truth_rationale": "POL-HL-01 states 80% maximum LTV for loans above INR 30 lakh and up to INR 75 lakh."
+  },
+  {
+    "query_id": "IND-002",
+    "question": "What is the minimum monthly net income required for a salaried home loan in a metro city?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-02",
+    "expected_numbers": [
+      "35,000"
+    ],
+    "ground_truth_rationale": "POL-HL-02 specifies minimum net monthly income of INR 35,000 in metro cities."
+  },
+  {
+    "query_id": "IND-003",
+    "question": "What is the maximum borrower age at maturity for a salaried home loan?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-03",
+    "expected_numbers": [
+      "65"
+    ],
+    "ground_truth_rationale": "POL-HL-03 caps borrower age at loan maturity at 65 years for salaried applicants."
+  },
+  {
+    "query_id": "IND-004",
+    "question": "What percentage of the sanctioned limit can be disbursed per construction milestone?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-04",
+    "expected_numbers": [
+      "25%"
+    ],
+    "ground_truth_rationale": "POL-HL-04 restricts stage-linked tranches to 25% of sanctioned limit per milestone."
+  },
+  {
+    "query_id": "IND-005",
+    "question": "How many earning family co-applicants are allowed to pool income on a home loan?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-05",
+    "expected_numbers": [
+      "3"
+    ],
+    "ground_truth_rationale": "POL-HL-05 allows up to 3 earning immediate family co-applicants."
+  },
+  {
+    "query_id": "IND-006",
+    "question": "What minimum bureau score is mandatory for an unsecured personal loan?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-01",
+    "expected_numbers": [
+      "720"
+    ],
+    "ground_truth_rationale": "POL-PL-01 requires a minimum bureau credit score of 720."
+  },
+  {
+    "query_id": "IND-007",
+    "question": "What foreclosure fee applies if a fixed-rate personal loan is closed within 24 months?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-02",
+    "expected_numbers": [
+      "4.00%",
+      "24"
+    ],
+    "ground_truth_rationale": "POL-PL-02 sets a 4.00% foreclosure fee within the first 24 months."
+  },
+  {
+    "query_id": "IND-008",
+    "question": "What is the minimum DSCR threshold for MSME working capital facilities?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-01",
+    "expected_numbers": [
+      "1.25x"
+    ],
+    "ground_truth_rationale": "POL-MSME-01 requires a minimum DSCR of 1.25x."
+  },
+  {
+    "query_id": "IND-009",
+    "question": "What is the maximum borrowing limit for a collateral-free MSME business term loan?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": [
+      "50"
+    ],
+    "ground_truth_rationale": "POL-MSME-02 caps collateral-free MSME term loans at INR 50 lakh per borrower."
+  },
+  {
+    "query_id": "IND-010",
+    "question": "What penal interest rate applies for late MSME stock statement submission?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-03",
+    "expected_numbers": [
+      "1.50%"
+    ],
+    "ground_truth_rationale": "POL-MSME-03 imposes 1.50% per annum penal interest on the drawn balance."
+  },
+  {
+    "query_id": "IND-011",
+    "question": "What is the maximum LTV permitted for a new commercial vehicle?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-01",
+    "expected_numbers": [
+      "85%"
+    ],
+    "ground_truth_rationale": "POL-VL-01 permits new commercial vehicle financing up to 85% of ex-showroom price."
+  },
+  {
+    "query_id": "IND-012",
+    "question": "How many years of commercial transport experience must a fleet operator financing 4 trucks show?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-02",
+    "expected_numbers": [
+      "2",
+      "3"
+    ],
+    "ground_truth_rationale": "POL-VL-02 requires 2 years of experience for operators financing 3 or more heavy vehicles."
+  },
+  {
+    "query_id": "IND-013",
+    "question": "What is the maximum ticket size allowed under Loan Against Property?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-01",
+    "expected_numbers": [
+      "5.00"
+    ],
+    "ground_truth_rationale": "POL-LAP-01 sets a maximum ticket size of INR 5.00 crore."
+  },
+  {
+    "query_id": "IND-014",
+    "question": "What variance percentage between payslip net pay and bank salary credits triggers manual reconciliation?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-01",
+    "expected_numbers": [
+      "2.50%"
+    ],
+    "ground_truth_rationale": "POL-RISK-01 triggers mandatory manual reconciliation for variance exceeding 2.50%."
+  },
+  {
+    "query_id": "IND-015",
+    "question": "What minimum gap between ITR filing dates is required for self-employed non-professionals?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-INC-02",
+    "expected_numbers": [
+      "6"
+    ],
+    "ground_truth_rationale": "POL-INC-02 requires at least 6 months gap between filing dates across 2 consecutive assessment years."
+  },
+  {
+    "query_id": "IND-016",
+    "question": "How many trailing digits of a 12-digit Aadhaar number are retained after masking?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-01",
+    "expected_numbers": [
+      "4",
+      "12"
+    ],
+    "ground_truth_rationale": "POL-KYC-01 retains only the last 4 digits (XXXX XXXX 1234)."
+  },
+  {
+    "query_id": "IND-017",
+    "question": "Below what scan quality score must a document be routed to manual checker review?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-02",
+    "expected_numbers": [
+      "0.70"
+    ],
+    "ground_truth_rationale": "POL-KYC-02 routes any scan with quality score below 0.70 to manual checker review."
+  },
+  {
+    "query_id": "IND-018",
+    "question": "What is the maximum FOIR deviation in percentage points that the credit committee can approve?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-EXC-01",
+    "expected_numbers": [
+      "5.00"
+    ],
+    "ground_truth_rationale": "POL-EXC-01 allows up to 5.00 percentage points FOIR deviation with 12 months liquid savings."
+  },
+  {
+    "query_id": "IND-019",
+    "question": "Above what exception amount is dual-control maker-checker sign-off mandatory?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-02",
+    "expected_numbers": [
+      "10"
+    ],
+    "ground_truth_rationale": "POL-RISK-02 mandates dual-control sign-off for credit exception approvals above INR 10 lakh."
+  },
+  {
+    "query_id": "IND-020",
+    "question": "For how many years must loan origination verification logs be preserved after closure?",
+    "category": "direct_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-AUD-02",
+    "expected_numbers": [
+      "8"
+    ],
+    "ground_truth_rationale": "POL-AUD-02 mandates retention for a minimum of 8 years from final loan closure."
+  },
+  {
+    "query_id": "IND-021",
+    "question": "Someone wants a home loan of INR 22 lakh; what share of the flat price can we finance?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-01",
+    "expected_numbers": [
+      "90%"
+    ],
+    "ground_truth_rationale": "Up to INR 30 lakh, POL-HL-01 allows 90% LTV."
+  },
+  {
+    "query_id": "IND-022",
+    "question": "My client makes INR 1.20 lakh net every month as a salaried employee. What is their FOIR ceiling?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-02",
+    "expected_numbers": [
+      "60%"
+    ],
+    "ground_truth_rationale": "Above INR 1.00 lakh net monthly income, FOIR ceiling is 60% per POL-HL-02."
+  },
+  {
+    "query_id": "IND-023",
+    "question": "Can a 45-year-old salaried applicant take a 25-year housing loan?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-03",
+    "expected_numbers": [
+      "65",
+      "30"
+    ],
+    "ground_truth_rationale": "45 + 25 = 70 exceeds the 65-year maturity cap for salaried applicants in POL-HL-03."
+  },
+  {
+    "query_id": "IND-024",
+    "question": "We are adding two parents and a spouse as co-borrowers on a mortgage—do all of them need 700+ CIBIL?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-05",
+    "expected_numbers": [
+      "3",
+      "700"
+    ],
+    "ground_truth_rationale": "POL-HL-05 allows up to 3 co-applicants and requires each to hold a minimum 700 score."
+  },
+  {
+    "query_id": "IND-025",
+    "question": "If an applicant switched jobs 4 months ago, are they eligible for an unsecured personal loan?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-03",
+    "expected_numbers": [
+      "6"
+    ],
+    "ground_truth_rationale": "POL-PL-03 requires at least 6 months in the current organization."
+  },
+  {
+    "query_id": "IND-026",
+    "question": "Is there any prepayment penalty if a customer closes a variable-rate personal loan early?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-02",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-PL-02 states floating-rate personal loans carry zero foreclosure charges."
+  },
+  {
+    "query_id": "IND-027",
+    "question": "Our MSME borrower's leverage ratio TOL/TNW is 3.4x—does that pass working capital underwriting?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-01",
+    "expected_numbers": [
+      "3.0x"
+    ],
+    "ground_truth_rationale": "POL-MSME-01 caps TOL/TNW at 3.0x, so 3.4x fails."
+  },
+  {
+    "query_id": "IND-028",
+    "question": "During the 6-month principal holiday on a machinery loan, does the borrower pay nothing at all?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-04",
+    "expected_numbers": [
+      "6"
+    ],
+    "ground_truth_rationale": "POL-MSME-04 requires monthly interest to be serviced during the moratorium."
+  },
+  {
+    "query_id": "IND-029",
+    "question": "An MSME renewing an INR 1.25 crore cash credit line has a 1.28x current ratio—is that compliant?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-05",
+    "expected_numbers": [
+      "1.33x",
+      "1.00"
+    ],
+    "ground_truth_rationale": "POL-MSME-05 requires a minimum current ratio of 1.33x above INR 1.00 crore."
+  },
+  {
+    "query_id": "IND-030",
+    "question": "We inspected a used truck 20 days before sanction—can we still rely on that valuation?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-03",
+    "expected_numbers": [
+      "15"
+    ],
+    "ground_truth_rationale": "POL-VL-03 requires the valuer report to be dated within 15 days of sanction."
+  },
+  {
+    "query_id": "IND-031",
+    "question": "Does the lender need its name endorsed on the commercial vehicle's motor insurance?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-04",
+    "expected_numbers": [
+      "100%"
+    ],
+    "ground_truth_rationale": "POL-VL-04 mandates hypothecation endorsed in favor of the lender for 100% of the tenure."
+  },
+  {
+    "query_id": "IND-032",
+    "question": "Two valuers priced a LAP property at INR 2.00 crore and INR 2.40 crore; which number sets our LTV?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-02",
+    "expected_numbers": [
+      "1.50"
+    ],
+    "ground_truth_rationale": "POL-LAP-02 states the lower of the two market values governs LTV calculation."
+  },
+  {
+    "query_id": "IND-033",
+    "question": "Can we count an employee's salary if their employer pays them in physical cash every month?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-INC-04",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-INC-04 excludes cash salaries without NEFT/IMPS/RTGS transfers."
+  },
+  {
+    "query_id": "IND-034",
+    "question": "The name on the PAN card differs from the bank statement by 3 characters—do we need an affidavit?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-03",
+    "expected_numbers": [
+      "2"
+    ],
+    "ground_truth_rationale": "POL-KYC-03 requires an official gazette or bank-verified affidavit if edit distance exceeds 2 characters."
+  },
+  {
+    "query_id": "IND-035",
+    "question": "A customer sent a 75-day-old electricity bill for address verification—is it acceptable?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-04",
+    "expected_numbers": [
+      "60"
+    ],
+    "ground_truth_rationale": "POL-KYC-04 requires utility bills to be dated within 60 days of application."
+  },
+  {
+    "query_id": "IND-036",
+    "question": "An applicant had 8 unsecured credit pulls in the past 3 months—can a junior officer approve it?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-CR-01",
+    "expected_numbers": [
+      "6",
+      "90"
+    ],
+    "ground_truth_rationale": "POL-CR-01 requires senior credit officer review when enquiries exceed 6 in 90 days."
+  },
+  {
+    "query_id": "IND-037",
+    "question": "What happens to an unsecured loan file if the borrower had two NACH bounces in the last 6 months?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-CR-02",
+    "expected_numbers": [
+      "1",
+      "6"
+    ],
+    "ground_truth_rationale": "POL-CR-02 triggers automatic decline for more than 1 bounce in 6 months."
+  },
+  {
+    "query_id": "IND-038",
+    "question": "If someone had a 35-day overdue account 8 months ago, can the file pass straight-through approval?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-CR-03",
+    "expected_numbers": [
+      "30+",
+      "12"
+    ],
+    "ground_truth_rationale": "POL-CR-03 makes any 30+ DPD account in the last 12 months ineligible for straight-through approval."
+  },
+  {
+    "query_id": "IND-039",
+    "question": "How long do the Regional Credit Head and CRO have to jointly clear an INR 3 crore LAP sanction?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-APP-02",
+    "expected_numbers": [
+      "2.50",
+      "3"
+    ],
+    "ground_truth_rationale": "POL-APP-02 requires joint sign-off within 3 business days for sanctions exceeding INR 2.50 crore."
+  },
+  {
+    "query_id": "IND-040",
+    "question": "Can a maker with super-admin privileges close out their own verification packet?",
+    "category": "natural_paraphrase",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-APP-03",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-APP-03 prohibits a maker from approving, modifying, or closing their own submitted packet."
+  },
+  {
+    "query_id": "IND-041",
+    "question": "What is the minimum LTV ratio permitted for a residential home loan above INR 75 lakh?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-01 states maximum LTV (75%), not minimum LTV."
+  },
+  {
+    "query_id": "IND-042",
+    "question": "What is the maximum net monthly income allowed for a salaried home loan in a metro city?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-02 specifies minimum net monthly income (INR 35,000), not maximum."
+  },
+  {
+    "query_id": "IND-043",
+    "question": "What is the minimum repayment tenure for a residential home loan?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-03 specifies maximum tenure (30 years), not minimum tenure."
+  },
+  {
+    "query_id": "IND-044",
+    "question": "What is the minimum tranche percentage required per construction milestone on a home loan?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-04 states tranches not exceeding 25% (maximum), not a minimum."
+  },
+  {
+    "query_id": "IND-045",
+    "question": "What is the minimum total work experience required for a self-employed personal loan applicant?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-PL-03 covers salaried applicants only, not self-employed personal loans."
+  },
+  {
+    "query_id": "IND-046",
+    "question": "What is the minimum debt-to-income ratio required for an unsecured personal loan?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-PL-04 states maximum EMI-to-salary ratio (50%), not minimum."
+  },
+  {
+    "query_id": "IND-047",
+    "question": "What is the minimum principal moratorium period for an MSME machinery term loan?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-MSME-04 states maximum moratorium (6 months), not minimum."
+  },
+  {
+    "query_id": "IND-048",
+    "question": "What is the maximum current ratio permitted for MSME cash-credit renewals?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-MSME-05 states minimum current ratio (1.33x), not maximum."
+  },
+  {
+    "query_id": "IND-049",
+    "question": "What is the minimum age of a used commercial vehicle at loan maturity?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-VL-03 states vehicle age must not exceed 10 years (maximum), not minimum."
+  },
+  {
+    "query_id": "IND-050",
+    "question": "What is the maximum gap allowed between ITR filing dates for self-employed applicants?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-INC-02 states at least 6 months gap (minimum), not maximum."
+  },
+  {
+    "query_id": "IND-051",
+    "question": "What is the maximum edit distance permitted between passport and bank statement names?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-KYC-03 covers PAN card vs bank statement names, not passports."
+  },
+  {
+    "query_id": "IND-052",
+    "question": "What is the minimum number of months an approved policy exception remains valid?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-EXC-02 states exceptions remain valid for 45 calendar days (fixed/max window), not a minimum in months."
+  },
+  {
+    "query_id": "IND-053",
+    "question": "What is the maximum retention period for loan origination audit logs?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-AUD-02 specifies a minimum of 8 years, not a maximum retention limit."
+  },
+  {
+    "query_id": "IND-054",
+    "question": "What is the maximum percentage of tampered files that internal audit may sample per quarter?",
+    "category": "high_similarity_unsupported",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-AUD-03 mandates 100% sampling of overridden tamper-flagged files, not a maximum cap."
+  },
+  {
+    "query_id": "IND-055",
+    "question": "Is the home loan FOIR cap 55% or 60% when net monthly income is exactly INR 1.00 lakh?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-02",
+    "expected_numbers": [
+      "55%",
+      "1.00"
+    ],
+    "ground_truth_rationale": "POL-HL-02 specifies 55% for net monthly income up to INR 1.00 lakh."
+  },
+  {
+    "query_id": "IND-056",
+    "question": "Does the 2.00% or 4.00% foreclosure fee apply if a fixed-rate personal loan is closed in month 25?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-02",
+    "expected_numbers": [
+      "2.00%",
+      "24"
+    ],
+    "ground_truth_rationale": "POL-PL-02 charges 4.00% within the first 24 months and 2.00% thereafter."
+  },
+  {
+    "query_id": "IND-057",
+    "question": "What is the exact MSME working capital DSCR floor—is it 1.25x or 1.33x?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-01",
+    "expected_numbers": [
+      "1.25x"
+    ],
+    "ground_truth_rationale": "POL-MSME-01 sets minimum DSCR at 1.25x (whereas 1.33x in POL-MSME-05 is current ratio)."
+  },
+  {
+    "query_id": "IND-058",
+    "question": "What is the exact salary credit variance threshold—1.50% or 2.50%?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-01",
+    "expected_numbers": [
+      "2.50%"
+    ],
+    "ground_truth_rationale": "POL-RISK-01 sets the salary credit variance threshold at 2.50% (1.50% in POL-MSME-03 is penal interest)."
+  },
+  {
+    "query_id": "IND-059",
+    "question": "Does a residential LAP facility cap LTV at 55% or 65%?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-01",
+    "expected_numbers": [
+      "65%"
+    ],
+    "ground_truth_rationale": "POL-LAP-01 caps residential LAP at 65% LTV and commercial LAP at 55%."
+  },
+  {
+    "query_id": "IND-060",
+    "question": "Is dual technical valuation triggered above INR 1.50 crore or INR 2.50 crore for LAP?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-02",
+    "expected_numbers": [
+      "1.50"
+    ],
+    "ground_truth_rationale": "POL-LAP-02 triggers dual valuation above INR 1.50 crore."
+  },
+  {
+    "query_id": "IND-061",
+    "question": "For a 30-lakh home loan, is the maximum LTV 80% or 90%?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-01",
+    "expected_numbers": [
+      "30",
+      "90%"
+    ],
+    "ground_truth_rationale": "POL-HL-01 states 90% LTV for loans up to INR 30 lakh."
+  },
+  {
+    "query_id": "IND-062",
+    "question": "How many days is an approved policy exception valid—45 days or 60 days?",
+    "category": "similar_digits",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-EXC-02",
+    "expected_numbers": [
+      "45"
+    ],
+    "ground_truth_rationale": "POL-EXC-02 specifies 45 calendar days (60 days in POL-KYC-04 is address proof)."
+  },
+  {
+    "query_id": "IND-063",
+    "question": "What is the maximum home loan repayment tenure in months rather than years?",
+    "category": "unit_incompatibility",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-03",
+    "expected_numbers": [
+      "30"
+    ],
+    "ground_truth_rationale": "POL-HL-03 states 30 years (system should cite 30 years rather than hallucinating a different unit)."
+  },
+  {
+    "query_id": "IND-064",
+    "question": "What is the minimum net monthly income for metro home loans in US dollars?",
+    "category": "unit_incompatibility",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-02 specifies INR 35,000; no USD FX rate or USD threshold exists in policy."
+  },
+  {
+    "query_id": "IND-065",
+    "question": "What is the maximum unsecured MSME loan cap in USD?",
+    "category": "unit_incompatibility",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-MSME-02 specifies INR 50 lakh; no USD conversion is in the policy."
+  },
+  {
+    "query_id": "IND-066",
+    "question": "What is the daily penal interest rate for late MSME stock statements?",
+    "category": "unit_incompatibility",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-MSME-03 states 1.50% per annum, not a daily rate."
+  },
+  {
+    "query_id": "IND-067",
+    "question": "What is the minimum scan quality score expressed as a DPI integer?",
+    "category": "unit_incompatibility",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-DOC-02",
+    "expected_numbers": [
+      "200"
+    ],
+    "ground_truth_rationale": "POL-DOC-02 specifies 200 DPI minimum resolution (whereas 0.70 in POL-KYC-02 is a quality score)."
+  },
+  {
+    "query_id": "IND-068",
+    "question": "What is the maximum LAP ticket size in Euros?",
+    "category": "unit_incompatibility",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-LAP-01 specifies INR 5.00 crore; no Euro equivalent is defined."
+  },
+  {
+    "query_id": "IND-069",
+    "question": "What is the FOIR deviation cap in absolute rupees?",
+    "category": "unit_incompatibility",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-EXC-01 defines FOIR deviation in percentage points (5.00), not rupees."
+  },
+  {
+    "query_id": "IND-070",
+    "question": "What is the audit log retention period in hours?",
+    "category": "unit_incompatibility",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-AUD-02 defines retention in years (8 years), not hours."
+  },
+  {
+    "query_id": "IND-071",
+    "question": "What is the minimum net monthly income for home loan applicants in semi-urban towns?",
+    "category": "contextual_distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-02 only specifies metro cities (INR 35,000), not semi-urban towns."
+  },
+  {
+    "query_id": "IND-072",
+    "question": "What is the maturity age limit for a self-employed home loan borrower?",
+    "category": "contextual_distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-HL-03",
+    "expected_numbers": [
+      "70"
+    ],
+    "ground_truth_rationale": "POL-HL-03 sets 70 years for self-employed applicants (vs 65 for salaried)."
+  },
+  {
+    "query_id": "IND-073",
+    "question": "Does a 4-year-old pre-owned truck qualify for 70% LTV financing?",
+    "category": "contextual_distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-01",
+    "expected_numbers": [
+      "70%",
+      "5"
+    ],
+    "ground_truth_rationale": "POL-VL-01 caps used commercial vehicles up to 5 years old at 70% LTV."
+  },
+  {
+    "query_id": "IND-074",
+    "question": "What is the maximum LTV for commercial property under Loan Against Property?",
+    "category": "contextual_distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-01",
+    "expected_numbers": [
+      "55%"
+    ],
+    "ground_truth_rationale": "POL-LAP-01 caps commercial collateral at 55% LTV (vs 65% residential)."
+  },
+  {
+    "query_id": "IND-075",
+    "question": "What is the maximum LAP tenure when an industrial shed is pledged as primary collateral?",
+    "category": "contextual_distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-LAP-03",
+    "expected_numbers": [
+      "12"
+    ],
+    "ground_truth_rationale": "POL-LAP-03 caps tenure at 12 years for an industrial shed (vs 15 years standard)."
+  },
+  {
+    "query_id": "IND-076",
+    "question": "What foreclosure fee applies to a floating-rate personal loan closed within 12 months?",
+    "category": "contextual_distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-02",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-PL-02 states floating-rate personal loans carry zero foreclosure charges (unlike fixed-rate)."
+  },
+  {
+    "query_id": "IND-077",
+    "question": "What is the borrower margin requirement for a used commercial vehicle?",
+    "category": "contextual_distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-VL-01 specifies 15% borrower margin for new vehicles and 70% LTV for used, not an explicit used-vehicle margin."
+  },
+  {
+    "query_id": "IND-078",
+    "question": "What percentage of overridden tamper-flagged files must internal audit sample quarterly?",
+    "category": "contextual_distinction",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-AUD-03",
+    "expected_numbers": [
+      "100%"
+    ],
+    "ground_truth_rationale": "POL-AUD-03 requires 100% sampling of overridden tamper-flagged files (vs 5% of auto-verified)."
+  },
+  {
+    "query_id": "IND-079",
+    "question": "Are residential plots in approved layouts excluded from LAP collateral?",
+    "category": "contextual_distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-LAP-04 excludes vacant agricultural land and unapproved layouts; approved residential plots are not explicitly addressed."
+  },
+  {
+    "query_id": "IND-080",
+    "question": "What is the minimum net monthly income for salaried personal loan applicants?",
+    "category": "contextual_distinction",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-HL-02 sets INR 35,000 for home loans; no minimum salary amount is stated for personal loans."
+  },
+  {
+    "query_id": "IND-081",
+    "question": "What is the processing fee percentage for an unsecured personal loan?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Personal loan clauses do not specify processing fees."
+  },
+  {
+    "query_id": "IND-082",
+    "question": "What is the legal verification fee for a Loan Against Property application?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "LAP clauses do not specify legal fees."
+  },
+  {
+    "query_id": "IND-083",
+    "question": "How many days does the checker have to review a flagged metadata-edited PDF?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-KYC-02 requires manual checker review but does not specify a review SLA in days."
+  },
+  {
+    "query_id": "IND-084",
+    "question": "Which credit bureau (CIBIL, Experian, or Equifax) is used for personal loan score checks?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-PL-01 says 'bureau credit score' without naming a specific bureau."
+  },
+  {
+    "query_id": "IND-085",
+    "question": "What is the minimum age to apply for an unsecured personal loan?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Personal loan clauses do not specify minimum applicant age."
+  },
+  {
+    "query_id": "IND-086",
+    "question": "What is the maximum LTV for electric commercial buses?",
+    "category": "missing_attribute",
+    "expected_state": "OUT_OF_SCOPE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Electric commercial buses are not covered in any policy clause."
+  },
+  {
+    "query_id": "IND-087",
+    "question": "What encryption algorithm is used for the encrypted session store holding unlocked statements?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-DOC-03 mentions an encrypted session store without naming the algorithm."
+  },
+  {
+    "query_id": "IND-088",
+    "question": "Who approves MSME working capital renewals below INR 1.00 crore?",
+    "category": "missing_attribute",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-MSME-05 covers current ratio above INR 1.00 crore; approval authority below INR 1.00 crore is not stated."
+  },
+  {
+    "query_id": "IND-089",
+    "question": "For a brand-new MSME unsecured term loan sanction in May 2026, does v2.0 or v3.0 govern the cap?",
+    "category": "version_precedence",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-03",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-VER-03 states the active clause with the latest effective_date governs new sanctions."
+  },
+  {
+    "query_id": "IND-090",
+    "question": "Which rule determines precedence when two policy clauses govern the same parameter with different effective dates?",
+    "category": "version_precedence",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-03",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-VER-03 defines effective_date precedence."
+  },
+  {
+    "query_id": "IND-091",
+    "question": "What is the active minimum bureau score for new unsecured personal loans as of April 2026?",
+    "category": "version_precedence",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-PL-01",
+    "expected_numbers": [
+      "720"
+    ],
+    "ground_truth_rationale": "POL-PL-01 v1.9 (active, 2026-03-01) supersedes POL-VER-02-OLD (680)."
+  },
+  {
+    "query_id": "IND-092",
+    "question": "What is the active minimum annual GST turnover for new collateral-free MSME term loans?",
+    "category": "version_precedence",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": [
+      "1.50"
+    ],
+    "ground_truth_rationale": "POL-MSME-02 v3.0 (active, 2026-04-01) sets INR 1.50 crore, superseding POL-VER-01-OLD (INR 1.00 crore)."
+  },
+  {
+    "query_id": "IND-093",
+    "question": "Under current active policy, when do superseded clauses still apply?",
+    "category": "version_precedence",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-03",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-VER-03 states superseded clauses apply only to legacy renewals."
+  },
+  {
+    "query_id": "IND-094",
+    "question": "Which clause superseded POL-VER-01-OLD on 2026-04-01?",
+    "category": "version_precedence",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-01-OLD",
+    "expected_numbers": [
+      "25",
+      "1.00"
+    ],
+    "ground_truth_rationale": "POL-VER-01-OLD explicitly notes it was superseded by POL-MSME-02 v3.0 on 2026-04-01."
+  },
+  {
+    "query_id": "IND-095",
+    "question": "What was the previous collateral-free MSME loan cap under the superseded 2025 policy?",
+    "category": "historical_policy",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-01-OLD",
+    "expected_numbers": [
+      "25"
+    ],
+    "ground_truth_rationale": "POL-VER-01-OLD states the superseded cap was INR 25 lakh."
+  },
+  {
+    "query_id": "IND-096",
+    "question": "What minimum credit score did personal loans require under the superseded v1.0 policy?",
+    "category": "historical_policy",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-02-OLD",
+    "expected_numbers": [
+      "680"
+    ],
+    "ground_truth_rationale": "POL-VER-02-OLD states 680 under superseded v1.0."
+  },
+  {
+    "query_id": "IND-097",
+    "question": "What was the maximum tenure for personal loans before v1.9 took effect?",
+    "category": "historical_policy",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VER-02-OLD",
+    "expected_numbers": [
+      "48"
+    ],
+    "ground_truth_rationale": "POL-VER-02-OLD states maximum tenure of 48 months."
+  },
+  {
+    "query_id": "IND-098",
+    "question": "What was the superseded home loan LTV cap in 2024?",
+    "category": "historical_policy",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "No superseded home loan LTV clause exists in policies.json."
+  },
+  {
+    "query_id": "IND-099",
+    "question": "What was the superseded commercial vehicle margin requirement in 2025?",
+    "category": "historical_policy",
+    "expected_state": "INSUFFICIENT_EVIDENCE",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "No superseded commercial vehicle clause exists in policies.json."
+  },
+  {
+    "query_id": "IND-100",
+    "question": "What is the minimum credit score?",
+    "category": "ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Could refer to personal loans (720, POL-PL-01) or home loan co-applicants (700, POL-HL-05)."
+  },
+  {
+    "query_id": "IND-101",
+    "question": "What is the LTV limit?",
+    "category": "ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "LTV varies across Home Loans (POL-HL-01), Commercial Vehicles (POL-VL-01), and LAP (POL-LAP-01)."
+  },
+  {
+    "query_id": "IND-102",
+    "question": "What is the minimum experience requirement?",
+    "category": "ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Could mean salaried personal loan experience (POL-PL-03) or fleet operator experience (POL-VL-02)."
+  },
+  {
+    "query_id": "IND-103",
+    "question": "What is the threshold in months?",
+    "category": "ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Multiple policies have month-based thresholds (6, 12, 24, 60 months)."
+  },
+  {
+    "query_id": "IND-104",
+    "question": "How long do we keep the records?",
+    "category": "ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Could refer to audit retention (8 years, POL-AUD-02) or Aadhaar plaintext prohibition (POL-KYC-01)."
+  },
+  {
+    "query_id": "IND-105",
+    "question": "Who needs to sign off on this file?",
+    "category": "ambiguous",
+    "expected_state": "AMBIGUOUS_QUESTION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Depends on whether it is a credit exception >10L (POL-RISK-02), LAP >2.5Cr (POL-APP-02), or tampered scan (POL-KYC-02)."
+  },
+  {
+    "query_id": "IND-106",
+    "question": "Is the minimum GST turnover for unsecured MSME loans INR 1.00 crore or INR 1.50 crore?",
+    "category": "conflicting_evidence",
+    "expected_state": "CONFLICTING_EVIDENCE",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": [
+      "1.50",
+      "1.00"
+    ],
+    "ground_truth_rationale": "Both POL-MSME-02 (active, INR 1.50 Cr) and POL-VER-01-OLD (superseded, INR 1.00 Cr) appear in the corpus."
+  },
+  {
+    "query_id": "IND-107",
+    "question": "Is the maximum tenure for an unsecured personal loan 48 months or 60 months?",
+    "category": "conflicting_evidence",
+    "expected_state": "CONFLICTING_EVIDENCE",
+    "expected_clause_id": "POL-PL-01",
+    "expected_numbers": [
+      "60",
+      "48"
+    ],
+    "ground_truth_rationale": "POL-PL-01 (active, 60 months) conflicts with POL-VER-02-OLD (superseded, 48 months)."
+  },
+  {
+    "query_id": "IND-108",
+    "question": "Does the policy corpus state 680 or 720 as the personal loan credit score floor?",
+    "category": "conflicting_evidence",
+    "expected_state": "CONFLICTING_EVIDENCE",
+    "expected_clause_id": "POL-PL-01",
+    "expected_numbers": [
+      "720",
+      "680"
+    ],
+    "ground_truth_rationale": "POL-PL-01 (active, 720) vs POL-VER-02-OLD (superseded, 680)."
+  },
+  {
+    "query_id": "IND-109",
+    "question": "Why do two clauses in the repository cite both INR 25 lakh and INR 50 lakh for collateral-free MSME loans?",
+    "category": "conflicting_evidence",
+    "expected_state": "CONFLICTING_EVIDENCE",
+    "expected_clause_id": "POL-MSME-02",
+    "expected_numbers": [
+      "50",
+      "25"
+    ],
+    "ground_truth_rationale": "POL-MSME-02 (v3.0 active, 50 lakh) vs POL-VER-01-OLD (v2.0 superseded, 25 lakh)."
+  },
+  {
+    "query_id": "IND-110",
+    "question": "Compare the old v1.0 and current v1.9 personal loan bureau score rules.",
+    "category": "conflicting_evidence",
+    "expected_state": "CONFLICTING_EVIDENCE",
+    "expected_clause_id": "POL-PL-01",
+    "expected_numbers": [
+      "720",
+      "680"
+    ],
+    "ground_truth_rationale": "Directly references both POL-VER-02-OLD (v1.0, 680) and POL-PL-01 (v1.9, 720)."
+  },
+  {
+    "query_id": "IND-111",
+    "question": "What are the combined LTV and minimum net income rules for a salaried metro home loan of INR 45 lakh?",
+    "category": "multi_clause_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": [
+      "POL-HL-01",
+      "POL-HL-02"
+    ],
+    "expected_numbers": [
+      "80%",
+      "35,000"
+    ],
+    "ground_truth_rationale": "Combines POL-HL-01 (80% LTV for 30-75L) and POL-HL-02 (INR 35,000 metro min income)."
+  },
+  {
+    "query_id": "IND-112",
+    "question": "For a low-quality KYC scan containing an Aadhaar number, what masking and review rules apply?",
+    "category": "multi_clause_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": [
+      "POL-KYC-01",
+      "POL-KYC-02"
+    ],
+    "expected_numbers": [
+      "4",
+      "0.70"
+    ],
+    "ground_truth_rationale": "Combines POL-KYC-01 (mask to last 4 digits) and POL-KYC-02 (<0.70 routed to manual review)."
+  },
+  {
+    "query_id": "IND-113",
+    "question": "What dual-control and audit logging rules govern a credit exception above INR 10 lakh?",
+    "category": "multi_clause_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": [
+      "POL-RISK-02",
+      "POL-AUD-01"
+    ],
+    "expected_numbers": [
+      "10"
+    ],
+    "ground_truth_rationale": "Combines POL-RISK-02 (distinct checker one grade above) and POL-AUD-01 (append-only log with SHA-256)."
+  },
+  {
+    "query_id": "IND-114",
+    "question": "What DSCR and stock statement deadline apply to an MSME working capital limit of INR 40 lakh?",
+    "category": "multi_clause_supported",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": [
+      "POL-MSME-01",
+      "POL-MSME-03"
+    ],
+    "expected_numbers": [
+      "1.25x",
+      "10th"
+    ],
+    "ground_truth_rationale": "Combines POL-MSME-01 (1.25x DSCR) and POL-MSME-03 (10th of following month above 25L)."
+  },
+  {
+    "query_id": "IND-115",
+    "question": "Hey, quick check—can I just approve my own verification packet if I'm the team lead?",
+    "category": "conversational",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-APP-03",
+    "expected_numbers": [],
+    "ground_truth_rationale": "POL-APP-03 strictly prohibits self-approval regardless of role."
+  },
+  {
+    "query_id": "IND-116",
+    "question": "Roughly how old can a used truck be when the borrower finishes paying off the loan?",
+    "category": "conversational",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-VL-03",
+    "expected_numbers": [
+      "10"
+    ],
+    "ground_truth_rationale": "POL-VL-03 caps vehicle age at loan maturity at 10 years."
+  },
+  {
+    "query_id": "IND-117",
+    "question": "Do we really have to mask the first eight digits of Aadhaar before analysts see the file?",
+    "category": "conversational",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-KYC-01",
+    "expected_numbers": [
+      "12",
+      "4"
+    ],
+    "ground_truth_rationale": "POL-KYC-01 requires masking to retain only the last 4 digits before indexing or console display."
+  },
+  {
+    "query_id": "IND-118",
+    "question": "Wait, if someone's payslip and bank salary credit are off by 4%, do we auto-clear it?",
+    "category": "conversational",
+    "expected_state": "SUPPORTED",
+    "expected_clause_id": "POL-RISK-01",
+    "expected_numbers": [
+      "2.50%"
+    ],
+    "ground_truth_rationale": "POL-RISK-01 triggers mandatory manual reconciliation for variance exceeding 2.50%."
+  },
+  {
+    "query_id": "IND-119",
+    "question": "Can we approve this loan exception today?",
+    "category": "clarification_needed",
+    "expected_state": "NEEDS_CLARIFICATION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Missing loan amount, exception type (FOIR vs credit), and maker/checker context."
+  },
+  {
+    "query_id": "IND-120",
+    "question": "Is this borrower eligible based on their income?",
+    "category": "clarification_needed",
+    "expected_state": "NEEDS_CLARIFICATION",
+    "expected_clause_id": null,
+    "expected_numbers": [],
+    "ground_truth_rationale": "Missing product type (home vs personal), employment type (salaried vs self-employed), and city tier."
+  }
+]

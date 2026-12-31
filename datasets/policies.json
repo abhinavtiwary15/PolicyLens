@@ -1,0 +1,434 @@
+[
+  {
+    "clause_id": "POL-HL-01",
+    "policy_title": "Home Loan Maximum LTV Ratio",
+    "version": "v2.4",
+    "effective_date": "2026-04-01",
+    "category": "Home Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] For residential home loans up to INR 30 lakh, the maximum Loan-to-Value (LTV) ratio is 90%. For loans above INR 30 lakh and up to INR 75 lakh, the maximum LTV ratio is 80%. For loans above INR 75 lakh, the maximum LTV ratio is 75%."
+  },
+  {
+    "clause_id": "POL-HL-02",
+    "policy_title": "Home Loan FOIR and Minimum Income",
+    "version": "v2.4",
+    "effective_date": "2026-04-01",
+    "category": "Home Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Salaried home loan applicants must maintain a Fixed Obligation to Income Ratio (FOIR) not exceeding 55% for net monthly income up to INR 1.00 lakh, and 60% above INR 1.00 lakh. Minimum net monthly income is INR 35,000 in metro cities."
+  },
+  {
+    "clause_id": "POL-HL-03",
+    "policy_title": "Home Loan Tenure and Age Cap",
+    "version": "v2.1",
+    "effective_date": "2026-01-15",
+    "category": "Home Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Maximum home loan repayment tenure is 30 years, subject to borrower age not exceeding 65 years at loan maturity for salaried applicants and 70 years for self-employed applicants."
+  },
+  {
+    "clause_id": "POL-HL-04",
+    "policy_title": "Home Loan Under-Construction Tranche Cap",
+    "version": "v1.3",
+    "effective_date": "2026-02-10",
+    "category": "Home Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Disbursements for under-construction residential properties are released in stage-linked tranches not exceeding 25% of sanctioned limit per construction milestone, subject to independent engineer certification."
+  },
+  {
+    "clause_id": "POL-HL-05",
+    "policy_title": "Home Loan Co-Applicant Clubbing Rule",
+    "version": "v1.8",
+    "effective_date": "2026-03-01",
+    "category": "Home Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Up to 3 earning immediate family co-applicants may combine net monthly income for home loan eligibility, provided each co-applicant holds a minimum bureau credit score of 700."
+  },
+  {
+    "clause_id": "POL-PL-01",
+    "policy_title": "Personal Loan Credit Score and Ticket Size",
+    "version": "v1.9",
+    "effective_date": "2026-03-01",
+    "category": "Personal Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Unsecured personal loans require a minimum bureau credit score of 720. Approved ticket sizes range from INR 50,000 to INR 20 lakh with fixed tenures between 12 months and 60 months."
+  },
+  {
+    "clause_id": "POL-PL-02",
+    "policy_title": "Personal Loan Prepayment and Foreclosure",
+    "version": "v1.9",
+    "effective_date": "2026-03-01",
+    "category": "Personal Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Floating-rate personal loans carry zero foreclosure charges. Fixed-rate personal loans attract a foreclosure fee of 4.00% on the principal outstanding if closed within the first 24 months, and 2.00% thereafter."
+  },
+  {
+    "clause_id": "POL-PL-03",
+    "policy_title": "Personal Loan Salaried Employment Stability",
+    "version": "v2.0",
+    "effective_date": "2026-04-01",
+    "category": "Personal Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Salaried personal loan applicants must demonstrate at least 2 years of total work experience and a minimum of 6 months in the current organization."
+  },
+  {
+    "clause_id": "POL-PL-04",
+    "policy_title": "Personal Loan Maximum Debt-to-Income Ratio",
+    "version": "v1.5",
+    "effective_date": "2026-02-15",
+    "category": "Personal Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Total monthly EMI obligations including the proposed unsecured personal loan must not exceed 50% of verified net monthly salary."
+  },
+  {
+    "clause_id": "POL-MSME-01",
+    "policy_title": "MSME Working Capital DSCR and Leverage",
+    "version": "v3.0",
+    "effective_date": "2026-04-01",
+    "category": "MSME Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] MSME working capital facilities require a minimum Debt Service Coverage Ratio (DSCR) of 1.25x and a maximum Total Outside Liabilities to Tangible Net Worth (TOL/TNW) ratio of 3.0x."
+  },
+  {
+    "clause_id": "POL-MSME-02",
+    "policy_title": "MSME Unsecured Business Loan Cap",
+    "version": "v3.0",
+    "effective_date": "2026-04-01",
+    "category": "MSME Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Collateral-free MSME business term loans are capped at INR 50 lakh per borrower, requiring at least 3 years of profitable operations and minimum annual GST turnover of INR 1.50 crore."
+  },
+  {
+    "clause_id": "POL-MSME-03",
+    "policy_title": "MSME Stock Statement Submission Penalty",
+    "version": "v2.2",
+    "effective_date": "2026-02-01",
+    "category": "MSME Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Working capital borrowers with sanctioned limits above INR 25 lakh must submit monthly stock and book-debt statements by the 10th of the following month. Late submission attracts penal interest of 1.50% per annum on the drawn balance."
+  },
+  {
+    "clause_id": "POL-MSME-04",
+    "policy_title": "MSME Term Loan Moratorium Limit",
+    "version": "v2.0",
+    "effective_date": "2026-03-10",
+    "category": "MSME Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Principal moratorium on MSME machinery term loans is restricted to a maximum of 6 months from first disbursement, during which monthly interest must be serviced."
+  },
+  {
+    "clause_id": "POL-MSME-05",
+    "policy_title": "MSME Current Ratio Floor",
+    "version": "v2.5",
+    "effective_date": "2026-03-20",
+    "category": "MSME Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] MSME borrowers seeking cash-credit renewals above INR 1.00 crore must maintain a minimum current ratio of 1.33x as per the latest audited balance sheet."
+  },
+  {
+    "clause_id": "POL-VL-01",
+    "policy_title": "Commercial Vehicle Loan Margin and LTV",
+    "version": "v2.0",
+    "effective_date": "2026-01-10",
+    "category": "Commercial Vehicle Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] New commercial vehicle financing is permitted up to 85% of the ex-showroom price, requiring a minimum borrower margin of 15%. Used commercial vehicles up to 5 years old are capped at 70% LTV."
+  },
+  {
+    "clause_id": "POL-VL-02",
+    "policy_title": "Commercial Vehicle Fleet Operator Experience",
+    "version": "v1.4",
+    "effective_date": "2026-02-01",
+    "category": "Commercial Vehicle Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Fleet operators financing 3 or more heavy commercial vehicles must demonstrate at least 2 years of commercial transport experience and valid national or state route permits."
+  },
+  {
+    "clause_id": "POL-VL-03",
+    "policy_title": "Used Commercial Vehicle Valuation Requirement",
+    "version": "v1.6",
+    "effective_date": "2026-02-20",
+    "category": "Commercial Vehicle Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Used commercial vehicle loans require an empanelled valuer inspection report dated within 15 days of sanction, and vehicle age at loan maturity must not exceed 10 years."
+  },
+  {
+    "clause_id": "POL-VL-04",
+    "policy_title": "Commercial Vehicle Comprehensive Insurance Mandate",
+    "version": "v1.2",
+    "effective_date": "2026-01-25",
+    "category": "Commercial Vehicle Loans",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Financed commercial vehicles must carry comprehensive motor insurance with hypothecation endorsed in favor of the lender for 100% of the loan tenure."
+  },
+  {
+    "clause_id": "POL-LAP-01",
+    "policy_title": "Loan Against Property Valuation and LTV",
+    "version": "v2.3",
+    "effective_date": "2026-03-15",
+    "category": "Loan Against Property",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Loan Against Property (LAP) facilities are capped at 65% LTV for residential collateral and 55% LTV for commercial collateral, with a maximum ticket size of INR 5.00 crore."
+  },
+  {
+    "clause_id": "POL-LAP-02",
+    "policy_title": "Loan Against Property Dual Valuation Threshold",
+    "version": "v2.1",
+    "effective_date": "2026-03-01",
+    "category": "Loan Against Property",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] LAP proposals above INR 1.50 crore require two independent technical valuation reports; the lower of the two market values governs the LTV calculation."
+  },
+  {
+    "clause_id": "POL-LAP-03",
+    "policy_title": "Loan Against Property Maximum Tenure",
+    "version": "v1.7",
+    "effective_date": "2026-02-05",
+    "category": "Loan Against Property",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Maximum repayment tenure for Loan Against Property is 15 years for self-employed borrowers and 12 years when the primary collateral is an industrial shed."
+  },
+  {
+    "clause_id": "POL-LAP-04",
+    "policy_title": "Loan Against Property Vacant Plot Exclusion",
+    "version": "v1.5",
+    "effective_date": "2026-01-20",
+    "category": "Loan Against Property",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Vacant agricultural land and unapproved layouts are ineligible as primary collateral for Loan Against Property facilities."
+  },
+  {
+    "clause_id": "POL-RISK-01",
+    "policy_title": "Bank Statement Salary Credit Variance Threshold",
+    "version": "v3.2",
+    "effective_date": "2026-04-01",
+    "category": "Income Verification",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Automated income verification compares declared payslip net pay against bank statement salary credits across the last 3 months. Any variance exceeding 2.50% triggers mandatory manual reconciliation."
+  },
+  {
+    "clause_id": "POL-INC-02",
+    "policy_title": "Self-Employed ITR Continuity Rule",
+    "version": "v2.0",
+    "effective_date": "2026-03-01",
+    "category": "Income Verification",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Self-employed non-professional applicants must submit audited financials and Income Tax Returns (ITR) for the last 2 consecutive assessment years with at least 6 months gap between filing dates."
+  },
+  {
+    "clause_id": "POL-INC-03",
+    "policy_title": "Variable Bonus Haircut Policy",
+    "version": "v1.9",
+    "effective_date": "2026-02-15",
+    "category": "Income Verification",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Annual performance bonuses are included in eligible monthly income only after applying a 50% haircut and verifying 2 consecutive years of bonus credit in bank statements."
+  },
+  {
+    "clause_id": "POL-INC-04",
+    "policy_title": "Cash Salary Ineligibility",
+    "version": "v2.4",
+    "effective_date": "2026-04-01",
+    "category": "Income Verification",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Salary payments disbursed in cash without verifiable electronic bank transfers (NEFT, IMPS, or RTGS) are excluded from eligible income computation."
+  },
+  {
+    "clause_id": "POL-KYC-01",
+    "policy_title": "PII Masking and Aadhaar Storage Rule",
+    "version": "v4.1",
+    "effective_date": "2026-04-01",
+    "category": "KYC Documentation",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] All ingested KYC documents containing 12-digit Aadhaar numbers must be masked to retain only the last 4 digits (XXXX XXXX 1234) before indexing or analyst console display. Full Aadhaar numbers must never be stored in plaintext."
+  },
+  {
+    "clause_id": "POL-KYC-03",
+    "policy_title": "PAN Name Mismatch Tolerance",
+    "version": "v2.2",
+    "effective_date": "2026-03-01",
+    "category": "KYC Documentation",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Minor spelling variations between PAN card and bank statement names require an official gazette or bank-verified affidavit if the normalized edit distance exceeds 2 characters."
+  },
+  {
+    "clause_id": "POL-KYC-04",
+    "policy_title": "Address Proof Recency Window",
+    "version": "v2.0",
+    "effective_date": "2026-02-01",
+    "category": "KYC Documentation",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Utility bills submitted as current address proof (electricity, piped gas, or postpaid telecom) must be dated within 60 days of the loan application date."
+  },
+  {
+    "clause_id": "POL-KYC-05",
+    "policy_title": "Corporate KYC Beneficial Ownership Threshold",
+    "version": "v3.1",
+    "effective_date": "2026-03-25",
+    "category": "KYC Documentation",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] For private limited borrowers, KYC verification is mandatory for every beneficial owner holding 10% or more equity shares or voting rights."
+  },
+  {
+    "clause_id": "POL-KYC-02",
+    "policy_title": "Document Tampering and Low-Quality Scan Escalation",
+    "version": "v4.1",
+    "effective_date": "2026-04-01",
+    "category": "Document Quality",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Any PDF flagged for post-issue modification or metadata editing, or any scan with quality score below 0.70, must be routed to manual checker review and must never be auto-approved."
+  },
+  {
+    "clause_id": "POL-DOC-02",
+    "policy_title": "Minimum OCR Resolution Standard",
+    "version": "v1.6",
+    "effective_date": "2026-02-10",
+    "category": "Document Quality",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Uploaded scanned documents must have a minimum resolution of 200 DPI and zero occluded balance digits; files failing OCR readability are marked unverified and returned for re-upload."
+  },
+  {
+    "clause_id": "POL-DOC-03",
+    "policy_title": "Password-Protected Statement Handling",
+    "version": "v1.4",
+    "effective_date": "2026-01-30",
+    "category": "Document Quality",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Password-protected bank statements must be unlocked using customer-supplied credentials in memory only; decrypted copies must never be persisted outside the encrypted session store."
+  },
+  {
+    "clause_id": "POL-CR-01",
+    "policy_title": "Recent Credit Enquiry Cooling-Off Rule",
+    "version": "v2.0",
+    "effective_date": "2026-03-01",
+    "category": "Credit Review",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Applicants with more than 6 unsecured credit bureau enquiries in the preceding 90 days require senior credit officer review before sanction."
+  },
+  {
+    "clause_id": "POL-CR-02",
+    "policy_title": "Cheque Bounce Tolerance in 6 Months",
+    "version": "v2.3",
+    "effective_date": "2026-03-15",
+    "category": "Credit Review",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] More than 1 outward cheque return or NACH bounce due to insufficient funds in the last 6 months triggers automatic decline for unsecured loans."
+  },
+  {
+    "clause_id": "POL-CR-03",
+    "policy_title": "Existing Delinquency Zero-Tolerance Gate",
+    "version": "v3.0",
+    "effective_date": "2026-04-01",
+    "category": "Credit Review",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Any active account reported 30+ Days Past Due (DPD) in the last 12 months is ineligible for straight-through approval."
+  },
+  {
+    "clause_id": "POL-EXC-01",
+    "policy_title": "FOIR Policy Deviation Cap",
+    "version": "v1.8",
+    "effective_date": "2026-02-20",
+    "category": "Exception Handling",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Credit committee may grant a FOIR deviation of up to 5.00 percentage points only when liquid savings exceed 12 months of proposed EMI obligations."
+  },
+  {
+    "clause_id": "POL-EXC-02",
+    "policy_title": "Exception Validity Window",
+    "version": "v1.5",
+    "effective_date": "2026-02-01",
+    "category": "Exception Handling",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Approved policy exceptions remain valid for 45 calendar days from checker sign-off; undisbursed cases after 45 days require fresh underwriting review."
+  },
+  {
+    "clause_id": "POL-EXC-03",
+    "policy_title": "Mandatory Deviation Reason Code",
+    "version": "v1.3",
+    "effective_date": "2026-01-15",
+    "category": "Exception Handling",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Every manual policy override must record a structured reason code, mitigating collateral or cash-flow evidence, and a non-empty reviewer justification."
+  },
+  {
+    "clause_id": "POL-RISK-02",
+    "policy_title": "Maker-Checker Dual Control Mandate",
+    "version": "v3.2",
+    "effective_date": "2026-04-01",
+    "category": "Approval Workflows",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] All credit exception approvals above INR 10 lakh require dual-control maker-checker sign-off where the checker is a distinct user at least one grade above the maker."
+  },
+  {
+    "clause_id": "POL-APP-02",
+    "policy_title": "High-Value Sanction Dual-Committee Sign-Off",
+    "version": "v2.1",
+    "effective_date": "2026-03-01",
+    "category": "Approval Workflows",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Commercial and LAP sanctions exceeding INR 2.50 crore require joint sign-off by Regional Credit Head and Chief Risk Officer within 3 business days."
+  },
+  {
+    "clause_id": "POL-APP-03",
+    "policy_title": "Self-Approval Prohibition",
+    "version": "v3.0",
+    "effective_date": "2026-04-01",
+    "category": "Approval Workflows",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Under no circumstances may a maker approve, modify, or close their own submitted verification packet; system RBAC must block identical maker_id and checker_id transitions."
+  },
+  {
+    "clause_id": "POL-AUD-01",
+    "policy_title": "Immutable Decision Audit Trail",
+    "version": "v2.5",
+    "effective_date": "2026-04-01",
+    "category": "Audit Requirements",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Every automated flag, citation, and human maker-checker decision must be logged with UTC timestamp, user role, and SHA-256 document hash in an append-only audit store."
+  },
+  {
+    "clause_id": "POL-AUD-02",
+    "policy_title": "Audit Record Retention Period",
+    "version": "v2.0",
+    "effective_date": "2026-01-10",
+    "category": "Audit Requirements",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Loan origination verification logs and checker sign-off records must be retained for a minimum of 8 years from final loan closure."
+  },
+  {
+    "clause_id": "POL-AUD-03",
+    "policy_title": "Quarterly Sampling Audit",
+    "version": "v1.4",
+    "effective_date": "2026-02-01",
+    "category": "Audit Requirements",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] Internal audit must independently sample at least 5% of auto-verified files and 100% of overridden tamper-flagged files every quarter."
+  },
+  {
+    "clause_id": "POL-VER-01-OLD",
+    "policy_title": "MSME Unsecured Business Loan Cap (Superseded)",
+    "version": "v2.0",
+    "effective_date": "2025-04-01",
+    "category": "Policy Version Changes",
+    "status": "superseded",
+    "text": "[FICTIONAL POLICY - SUPERSEDED] Collateral-free MSME business term loans were capped at INR 25 lakh per borrower with minimum annual GST turnover of INR 1.00 crore (superseded by POL-MSME-02 v3.0 on 2026-04-01)."
+  },
+  {
+    "clause_id": "POL-VER-02-OLD",
+    "policy_title": "Personal Loan Credit Score Floor (Superseded)",
+    "version": "v1.0",
+    "effective_date": "2025-01-01",
+    "category": "Policy Version Changes",
+    "status": "superseded",
+    "text": "[FICTIONAL POLICY - SUPERSEDED] Unsecured personal loans previously required a minimum bureau credit score of 680 and maximum tenure of 48 months (superseded by POL-PL-01 v1.9 on 2026-03-01)."
+  },
+  {
+    "clause_id": "POL-VER-03",
+    "policy_title": "Policy Effective Date Precedence Rule",
+    "version": "v1.1",
+    "effective_date": "2026-04-01",
+    "category": "Policy Version Changes",
+    "status": "active",
+    "text": "[FICTIONAL POLICY] When two policy clauses govern the same product parameter with different effective dates, the active clause with the latest effective_date governs new sanctions; superseded clauses apply only to legacy renewals."
+  }
+]
