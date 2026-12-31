@@ -1,11 +1,9 @@
-"""Localhost HTTP server for PolicyLens V3 (stdlib http.server + Pydantic v2)."""
+"""Localhost HTTP server for PolicyLens (stdlib http.server + Pydantic v2)."""
 
 from __future__ import annotations
 
-import importlib.util
 import json
 import mimetypes
-import sys
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -14,59 +12,26 @@ from urllib.parse import urlparse
 
 from backend.models import PolicyClause
 from backend.retriever import PolicyLensV3Retriever
+from baselines.policylens_v1.models import PolicyClause as V1PolicyClause
+from baselines.policylens_v1.policylens import PolicyLensRetriever as V1Retriever
+from baselines.policylens_v2.models import PolicyClause as V2PolicyClause
+from baselines.policylens_v2.retriever import PolicyLensV2Retriever
 
-_V3_ROOT = Path(__file__).resolve().parent.parent
-_PHASE2_ROOT = _V3_ROOT.parent.parent / "Phase_2"
-_V2_ROOT = _PHASE2_ROOT / "03_PolicyLens_V2"
-_V1_ROOT = _V3_ROOT.parent.parent / "05_Engineering_Demo" / "PolicyLens"
-
-if str(_V1_ROOT) not in sys.path:
-    sys.path.insert(0, str(_V1_ROOT))
-
-from src.models import PolicyClause as V1PolicyClause  # noqa: E402
-from src.policylens import PolicyLensRetriever as V1Retriever  # noqa: E402
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+_DEFAULT_POLICIES_PATH = _PROJECT_ROOT / "datasets" / "policies.json"
+_DEFAULT_EVAL_PATH = _PROJECT_ROOT / "results" / "evaluation_results.json"
+_FRONTEND_DIR = _PROJECT_ROOT / "frontend"
 
 
-def _load_v2_classes():
-    models_spec = importlib.util.spec_from_file_location("v2_models_srv", _V2_ROOT / "backend" / "models.py")
-    v2_models = importlib.util.module_from_spec(models_spec)
-    sys.modules["v2_models_srv"] = v2_models
-    models_spec.loader.exec_module(v2_models)
-
-    num_spec = importlib.util.spec_from_file_location("v2_numerical_srv", _V2_ROOT / "backend" / "numerical.py")
-    v2_num = importlib.util.module_from_spec(num_spec)
-    sys.modules["v2_numerical_srv"] = v2_num
-    num_spec.loader.exec_module(v2_num)
-
-    ret_src = (_V2_ROOT / "backend" / "retriever.py").read_text(encoding="utf-8")
-    ret_src = ret_src.replace("from .models import", "from v2_models_srv import").replace(
-        "from .numerical import", "from v2_numerical_srv import"
-    )
-    ns: dict[str, Any] = {}
-    exec(compile(ret_src, str(_V2_ROOT / "backend" / "retriever.py"), "exec"), ns)
-    return v2_models.PolicyClause, ns["PolicyLensV2Retriever"]
-
-
-V2PolicyClause, PolicyLensV2Retriever = _load_v2_classes()
-
-_DEFAULT_POLICIES_PATH = _V3_ROOT.parent / "03_Datasets" / "policies.json"
-_FALLBACK_POLICIES_PATH = _PHASE2_ROOT / "04_Datasets" / "policies.json"
-_DEFAULT_EVAL_PATH = _V3_ROOT.parent / "04_Evaluation" / "evaluation_results.json"
-_FRONTEND_DIR = _V3_ROOT / "frontend"
-
-
-class PolicyLensV3AppState:
-    """Holds loaded policies and V1, V2, V3 retrievers."""
+class PolicyLensAppState:
+    """Holds loaded policies, V1/V2/V3 retrievers, and evaluation results."""
 
     def __init__(
         self,
-        policies_path: Path | None = None,
+        policies_path: Path = _DEFAULT_POLICIES_PATH,
         eval_path: Path = _DEFAULT_EVAL_PATH,
     ) -> None:
-        resolved_policies = policies_path or (
-            _DEFAULT_POLICIES_PATH if _DEFAULT_POLICIES_PATH.is_file() else _FALLBACK_POLICIES_PATH
-        )
-        raw_policies = json.loads(resolved_policies.read_text(encoding="utf-8"))
+        raw_policies = json.loads(policies_path.read_text(encoding="utf-8"))
         self.clauses = [PolicyClause.model_validate(item) for item in raw_policies]
         self.v3_retriever = PolicyLensV3Retriever(self.clauses)
 
@@ -89,8 +54,10 @@ class PolicyLensV3AppState:
         self.eval_path = eval_path
 
 
-def make_handler(state: PolicyLensV3AppState) -> type[BaseHTTPRequestHandler]:
-    class PolicyLensV3Handler(BaseHTTPRequestHandler):
+def make_handler(state: PolicyLensAppState) -> type[BaseHTTPRequestHandler]:
+    """Create a request handler bound to `state`."""
+
+    class PolicyLensHandler(BaseHTTPRequestHandler):
         def log_message(self, format: str, *args: Any) -> None:
             return
 
@@ -125,7 +92,7 @@ def make_handler(state: PolicyLensV3AppState) -> type[BaseHTTPRequestHandler]:
                 if state.eval_path.is_file():
                     self._send_json(json.loads(state.eval_path.read_text(encoding="utf-8")))
                 else:
-                    self._send_json({"status": "not_yet_run", "datasets": {}})
+                    self._send_json({"status": "not_yet_run", "experiments": {}})
                 return
             self._serve_static(parsed.path)
 
@@ -145,32 +112,38 @@ def make_handler(state: PolicyLensV3AppState) -> type[BaseHTTPRequestHandler]:
 
             question = str(data.get("question", ""))
             v3_res = state.v3_retriever.query(question, query_id="LIVE")
-            v2_res = state.v2_retriever.query(question, query_id="LIVE")
-            v1_res = state.v1_retriever.query(question, query_id="LIVE")
+
+            def _safe_query(fn: Any, label: str) -> dict[str, Any]:
+                try:
+                    return fn(question, query_id="LIVE").model_dump()
+                except Exception as exc:
+                    return {"available": False, "error": f"{label} unavailable: {exc}"}
+
             self._send_json(
                 {
                     "v3": v3_res.model_dump(),
-                    "v2": v2_res.model_dump(),
-                    "v1": v1_res.model_dump(),
+                    "v2": _safe_query(state.v2_retriever.query, "PolicyLens V2"),
+                    "v1": _safe_query(state.v1_retriever.query, "PolicyLens V1"),
                 }
             )
 
-    return PolicyLensV3Handler
+    return PolicyLensHandler
 
 
 def create_server(
     host: str = "127.0.0.1",
     port: int = 8000,
-    policies_path: Path | None = None,
+    policies_path: Path = _DEFAULT_POLICIES_PATH,
     eval_path: Path = _DEFAULT_EVAL_PATH,
 ) -> ThreadingHTTPServer:
-    state = PolicyLensV3AppState(policies_path=policies_path, eval_path=eval_path)
+    """Create a configured ThreadingHTTPServer instance."""
+    state = PolicyLensAppState(policies_path=policies_path, eval_path=eval_path)
     return ThreadingHTTPServer((host, port), make_handler(state))
 
 
 def main() -> None:
     server = create_server(host="127.0.0.1", port=8000)
-    print("PolicyLens V3 server listening on http://127.0.0.1:8000")
+    print("PolicyLens listening on http://127.0.0.1:8000")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
