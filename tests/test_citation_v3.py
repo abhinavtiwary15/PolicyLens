@@ -6,7 +6,7 @@ from pathlib import Path
 from backend.citation import CitationVerifier
 from backend.models import CitationInfo, PolicyClause
 
-DATASETS_DIR = Path(__file__).resolve().parent.parent.parent.parent / "Phase_2" / "04_Datasets"
+DATASETS_DIR = Path(__file__).resolve().parent.parent / "datasets"
 
 
 def _load_policies() -> list[PolicyClause]:

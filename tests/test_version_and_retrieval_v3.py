@@ -7,7 +7,7 @@ from backend.models import PolicyClause, QueryState
 from backend.numerical import verify_numbers_against_source
 from backend.retriever import PolicyLensV3Retriever
 
-DATASETS_DIR = Path(__file__).resolve().parent.parent.parent.parent / "Phase_2" / "04_Datasets"
+DATASETS_DIR = Path(__file__).resolve().parent.parent / "datasets"
 
 
 def _load_policies() -> list[PolicyClause]:
