@@ -96,15 +96,24 @@ def _infer_operator(text: str, start: int) -> str | None:
 
 
 def _infer_attribute(text: str, start: int, end: int) -> str | None:
-    window = text[max(0, start - 40):min(len(text), end + 30)].lower()
+    # Restrict context to the local clause segment so comma-separated attributes don't bleed
+    left = text[max(0, start - 45):start]
+    for sep in (",", ";", "."):
+        if sep in left:
+            left = left.rsplit(sep, 1)[-1]
+    right = text[end:min(len(text), end + 35)]
+    for sep in (",", ";", "."):
+        if sep in right:
+            right = right.split(sep, 1)[0]
+    window = f"{left} {right}".lower()
     for attr, kws in (
         ("ltv", ("ltv", "loan-to-value")),
         ("foir", ("foir", "fixed obligation")),
         ("dscr", ("dscr",)),
         ("tol_tnw", ("tol/tnw",)),
         ("credit_score", ("credit score", "bureau score", "score")),
-        ("interest_rate", ("interest", "penal", "rate")),
-        ("foreclosure_fee", ("foreclosure", "prepayment")),
+        ("interest_rate", ("interest", "penal interest")),
+        ("fee", ("foreclosure", "prepayment", "fee", "charge", "penalty")),
         ("tenure", ("tenure", "maturity", "repayment")),
         ("income", ("income", "salary", "net pay")),
         ("ticket_size", ("ticket size", "loan", "cap", "sanction", "limit")),
@@ -256,6 +265,11 @@ def quantities_match(
     # Operator conflict check (e.g. explicit min vs explicit max)
     if expected.operator and candidate.operator:
         if {expected.operator, candidate.operator} == {"min", "max"}:
+            return False
+
+    # Attribute compatibility check (e.g. fee vs interest)
+    if expected.attribute and candidate.attribute:
+        if expected.attribute != candidate.attribute:
             return False
 
     return True

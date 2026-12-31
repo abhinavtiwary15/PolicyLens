@@ -65,6 +65,13 @@ def test_valid_numerical_equivalences(source: str, expected: list[str]) -> None:
         ("Cap is INR 75 lakh.", ["INR 7.5 crore"]),
         ("Age up to 5 years old.", ["5 months"]),
         ("Fee is 4.00%.", ["40%"]),
+        # Problem D counterexamples: ranges, directional bounds, fee vs interest
+        ("10%", ["10% to 20%"]),
+        ("10% fee, 20% interest", ["20% fee"]),
+        ("under 10%", ["above 10%"]),
+        ("below 25%", ["above 25%"]),
+        ("not exceeding 55%", ["minimum 55%"]),
+        ("10% interest, 20% fee", ["10% fee"]),
     ],
 )
 def test_incompatible_numerical_claims_rejected(source: str, bad_expected: list[str]) -> None:
