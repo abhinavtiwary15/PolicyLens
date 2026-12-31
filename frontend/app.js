@@ -40,6 +40,17 @@
       body: JSON.stringify({ question }),
     });
     const data = await resp.json();
+    if (!resp.ok || !data || !data.v3) {
+      resultArea.hidden = false;
+      stateBadge.textContent = "ERROR";
+      stateBadge.className = "badge badge-decline";
+      supportedBox.hidden = true;
+      declineBox.hidden = false;
+      document.getElementById("decline-reason").textContent =
+        (data && data.error) || "Unable to evaluate query.";
+      return;
+    }
+
     const v3 = data.v3;
     const v2 = data.v2;
     const v1 = data.v1;
@@ -82,13 +93,25 @@
       }
     }
 
-    document.getElementById("v1-answered").textContent = String(v1.answered);
-    document.getElementById("v1-state").textContent = v1.uncertainty_state;
-    document.getElementById("v1-clause").textContent = v1.predicted_clause_id || "None";
+    if (v1 && v1.available !== false && typeof v1.answered === "boolean") {
+      document.getElementById("v1-answered").textContent = String(v1.answered);
+      document.getElementById("v1-state").textContent = v1.uncertainty_state || "unknown";
+      document.getElementById("v1-clause").textContent = v1.predicted_clause_id || "None";
+    } else {
+      document.getElementById("v1-answered").textContent = "Unavailable";
+      document.getElementById("v1-state").textContent = (v1 && v1.error) || "Not loaded";
+      document.getElementById("v1-clause").textContent = "—";
+    }
 
-    document.getElementById("v2-answered").textContent = String(v2.answered);
-    document.getElementById("v2-state").textContent = v2.state;
-    document.getElementById("v2-clause").textContent = v2.citation ? v2.citation.clause_id : "None";
+    if (v2 && v2.available !== false && typeof v2.answered === "boolean") {
+      document.getElementById("v2-answered").textContent = String(v2.answered);
+      document.getElementById("v2-state").textContent = v2.state || "unknown";
+      document.getElementById("v2-clause").textContent = v2.citation ? v2.citation.clause_id : "None";
+    } else {
+      document.getElementById("v2-answered").textContent = "Unavailable";
+      document.getElementById("v2-state").textContent = (v2 && v2.error) || "Not loaded";
+      document.getElementById("v2-clause").textContent = "—";
+    }
 
     document.getElementById("v3-answered").textContent = String(v3.answered);
     document.getElementById("v3-state").textContent = v3.state;
